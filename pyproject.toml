@@ -1,0 +1,9 @@
+[project]
+name = "mcdonalds-store-management"
+version = "0.1.0"
+description = "In-memory McDonald's store management OOP exercise"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
